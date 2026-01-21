@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>15-Puzzle Challenge</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>15-Puzzle Challenge</h1>
+        
+        <!-- Start Screen -->
+        <div id="startScreen">
+            <p>Arrange the tiles in order from 1 to 15!</p>
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <!-- Game Area (hidden initially) -->
+        <div id="gameArea">
+            <div class="stats">
+                <div class="timer">Time: <span id="time">0s</span></div>
+                <div class="moves">Moves: <span id="moves">0</span></div>
+            </div>
+            <div class="game-board" id="board"></div>
+            <div class="controls">
+                <button id="shuffle">New Game</button>
+                <button id="reset">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Win Modal -->
+    <div class="win-message" id="winMessage">
+        <div class="win-content">
+            <h2>Congratulations! 🎉</h2>
+            <p>You solved the puzzle in <span id="finalTime">0</span> seconds</p>
+            <p>With <span id="finalMoves">0</span> moves</p>
+            <button id="playAgain">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
